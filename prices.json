@@ -191,7 +191,15 @@
    "nafta": 1.82,
    "premiumDiesel": 2.04,
    "lpg": 1.016
+  },
+  {
+   "datum": "2026-12-01",
+   "natural95": 1.535,
+   "premium": 1.731,
+   "nafta": 1.82,
+   "premiumDiesel": 2.04,
+   "lpg": 1.016
   }
  ],
- "skontrolovane": "2026-11-30T05:20:06+00:00"
+ "skontrolovane": "2026-12-01T06:22:09+00:00"
 }
