@@ -4,7 +4,15 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "10 4 * * *"   # každé ráno cca 5:10
+    # Ráno viackrát, lebo GitHub plánované spustenia často odkladá alebo vynechá.
+    # Časy sú v UTC: v zime +1 h (5:17 až 8:17), v lete +2 h.
+    - cron: "17 4 * * *"
+    - cron: "47 4 * * *"
+    - cron: "17 5 * * *"
+    - cron: "47 5 * * *"
+    - cron: "17 6 * * *"
+    - cron: "47 6 * * *"
+    - cron: "17 7 * * *"
   workflow_dispatch:
 
 permissions:
